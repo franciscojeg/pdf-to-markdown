@@ -1,40 +1,70 @@
-# PDF to Markdown con MarkItDown
+# PDF to Markdown
 
-Proyecto simple en Python para convertir archivos PDF a Markdown utilizando MarkItDown de Microsoft.
+Convert PDF files into clean Markdown using Microsoft's MarkItDown library.
 
-## Características
+This project automatically converts one or multiple PDF files into Markdown format, making them easier to use for documentation, AI applications, RAG systems, knowledge bases, and text analysis.
 
-- Convierte PDF a Markdown (.md)
-- Procesa todos los PDF de una carpeta automáticamente
-- Guarda los resultados en una carpeta de salida
-- Proyecto sencillo para aprender Python y automatización
+---
 
-## Requisitos
+## Features
 
-- Python 3.11 o superior
-- pip
+- Convert PDF files to Markdown (.md)
+- Batch processing (multiple PDFs)
+- Simple folder structure
+- Easy installation
+- Lightweight project
+- Built with Python
 
-## Instalación
+---
 
-Clona el repositorio:
+## Technologies
 
-```bash
-git clone https://github.com/TU_USUARIO/pdf-to-markdown.git
+- Python 3
+- MarkItDown
+- pathlib
+
+---
+
+## Project Structure
+
+```
+pdf-to-markdown/
+│
+├── convert.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── input/
+│
+├── output/
+│
+└── docs/
 ```
 
-Entra al proyecto:
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/franciscojeg/pdf-to-markdown.git
+```
+
+Move into the project
 
 ```bash
 cd pdf-to-markdown
 ```
 
-Crea un entorno virtual:
+Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-Actívalo:
+Activate it
 
 Windows
 
@@ -42,57 +72,84 @@ Windows
 venv\Scripts\activate
 ```
 
-Instala las dependencias:
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Uso
+---
 
-Coloca uno o más archivos PDF dentro de la carpeta:
+## Usage
+
+Place one or more PDF files inside
 
 ```
 input/
 ```
 
-Ejecuta:
+Run
 
 ```bash
 python convert.py
 ```
 
-Los archivos Markdown aparecerán en:
+Generated Markdown files will appear inside
 
 ```
 output/
 ```
 
-## Estructura
+---
+
+## Example
+
+Input
 
 ```
-pdf-to-markdown/
-│
-├── convert.py
-├── requirements.txt
-├── README.md
-├── input/
-└── output/
+input/
+
+contract.pdf
+manual.pdf
 ```
 
-## Tecnologías
+Output
 
-- Python
-- MarkItDown
+```
+output/
 
+contract.md
+manual.md
+```
+
+---
+
+## Demo
+
+![Demo](docs/demo.png)
+
+---
 
 ## Roadmap
 
-- [x] Convertir PDF a Markdown
-- [ ] Soporte para Word
-- [ ] Soporte para PowerPoint
-- [ ] Procesamiento por lotes
-- [ ] Resumen con IA
-- [ ] Integración con OpenAI
-- [ ] Búsqueda semántica
-- [ ] Sistema RAG
+- [x] PDF to Markdown conversion
+- [ ] Word (.docx) support
+- [ ] PowerPoint (.pptx) support
+- [ ] OCR improvements
+- [ ] AI summaries
+- [ ] Docker support
+- [ ] Command-line arguments
+
+---
+
+## Contributing
+
+Contributions are welcome.
+
+Feel free to open an issue or submit a Pull Request.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
