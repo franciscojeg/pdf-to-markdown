@@ -1,1 +1,1 @@
-Aquí se generarán automáticamente los archivos Markdown.
+Generated Markdown files will be stored in this folder.
