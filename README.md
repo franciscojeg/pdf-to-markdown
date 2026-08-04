@@ -84,3 +84,15 @@ pdf-to-markdown/
 
 - Python
 - MarkItDown
+
+
+## Roadmap
+
+- [x] Convertir PDF a Markdown
+- [ ] Soporte para Word
+- [ ] Soporte para PowerPoint
+- [ ] Procesamiento por lotes
+- [ ] Resumen con IA
+- [ ] Integración con OpenAI
+- [ ] Búsqueda semántica
+- [ ] Sistema RAG
