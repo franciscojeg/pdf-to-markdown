@@ -11,20 +11,35 @@ output_folder.mkdir(exist_ok=True)
 pdf_files = list(input_folder.glob("*.pdf"))
 
 if not pdf_files:
-    print("No se encontraron archivos PDF en la carpeta 'input'.")
+    print("No PDF files were found in the 'input' folder.")
+
 else:
-    for pdf in pdf_files:
-        print(f"Convirtiendo: {pdf.name}")
 
-        result = md.convert(str(pdf))
+    total = len(pdf_files)
 
-        output_file = output_folder / f"{pdf.stem}.md"
+    print(f"{total} PDF file(s) found.\n")
 
-        output_file.write_text(
-            result.text_content,
-            encoding="utf-8"
-        )
+    for index, pdf in enumerate(pdf_files, start=1):
 
-        print(f"Archivo generado: {output_file.name}")
+        print(f"[{index}/{total}] Converting {pdf.name}")
 
-print("Proceso finalizado.")
+        try:
+
+            result = md.convert(str(pdf))
+
+            output_file = output_folder / f"{pdf.stem}.md"
+
+            output_file.write_text(
+                result.text_content,
+                encoding="utf-8"
+            )
+
+            print(f"✔ Generated {output_file.name}\n")
+
+        except Exception as e:
+
+            print(f"✖ Error converting {pdf.name}")
+
+            print(e)
+
+print("Process completed.")
