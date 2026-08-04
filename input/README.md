@@ -1,1 +1,1 @@
-Coloca aquí los archivos PDF que deseas convertir.
+Place one or more PDF files in this folder before running the converter.
